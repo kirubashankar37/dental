@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhilip Dental Clinic — Advanced Smile & Painless Dental Care</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF9F6',
+            cream: '#F3EFEA',
+            tealDeep: '#0F4C5C',
+            tealDark: '#09323D',
+            sage: '#2D6A4F',
+            goldSoft: '#C59B27',
+            charcoal: '#1E293B',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #1E293B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .glass-nav {
+      background: rgba(250, 249, 246, 0.9);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-tealDeep selection:text-white">
+
+  <!-- Top Announcement & Bilingual Bar -->
+  <div class="bg-tealDark text-white text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span data-en="Open Today: 9:30 AM – 1:30 PM & 5:00 PM – 9:00 PM" data-ta="இன்று திறந்திருக்கும் நேரம்: காலை 9:30 – 1:30 & மாலை 5:00 – 9:00">Open Today: 9:30 AM – 1:30 PM & 5:00 PM – 9:00 PM</span>
+        </span>
+        <span class="hidden md:inline text-white/50">|</span>
+        <span class="hidden md:inline" data-en="Emergency Dental Care Available" data-ta="அவசர பல் சிகிச்சை வசதி உள்ளது">Emergency Dental Care Available</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="tel:+919876543210" class="hover:text-goldSoft transition font-medium">+91 98765 43210</a>
+        <button id="langToggle" onclick="toggleLanguage()" class="bg-white/15 hover:bg-white/25 text-white px-3 py-1 rounded-full font-semibold transition cursor-pointer">
+          தமிழ் / EN
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-tealDeep/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-tealDeep text-white flex items-center justify-center shadow-md group-hover:bg-tealDark transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-2.8 0-5 1.8-5 4.8 0 2.1.8 4.2 1.4 6.6.5 2.1 1 4.6 2.1 4.6.9 0 1.2-2.2 1.5-3.5.3 1.3.6 3.5 1.5 3.5 1.1 0 1.6-2.5 2.1-4.6.6-2.4 1.4-4.5 1.4-6.6C17 4.8 14.8 3 12 3z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-editorial text-2xl font-bold tracking-tight text-tealDeep block leading-none">Dhilip Dental</span>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-slate-500 font-semibold">Smile & Implant Studio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-700">
+        <a href="#treatments" class="hover:text-tealDeep transition" data-en="Treatments" data-ta="சிகிச்சைகள்">Treatments</a>
+        <a href="#doctors" class="hover:text-tealDeep transition" data-en="Our Doctors" data-ta="மருத்துவர்கள்">Our Doctors</a>
+        <a href="#technology" class="hover:text-tealDeep transition" data-en="Technology" data-ta="நவீன கருவிகள்">Technology</a>
+        <a href="#reviews" class="hover:text-tealDeep transition" data-en="Patient Stories" data-ta="நோயாளி கருத்துக்கள்">Patient Stories</a>
+        <a href="#contact" class="hover:text-tealDeep transition" data-en="Contact" data-ta="தொடர்புக்கு">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="#book" class="bg-tealDeep hover:bg-tealDark text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-sm hover:shadow transition" data-en="Book Appointment" data-ta="முன்பதிவு செய்ய">
+          Book Appointment
+        </a>
+        <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-cream" aria-label="Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-ivory border-t border-tealDeep/10 px-6 py-4 space-y-3 text-sm font-medium">
+      <a href="#treatments" onclick="toggleMobileMenu()" class="block py-1.5 text-slate-700">Treatments</a>
+      <a href="#doctors" onclick="toggleMobileMenu()" class="block py-1.5 text-slate-700">Our Doctors</a>
+      <a href="#technology" onclick="toggleMobileMenu()" class="block py-1.5 text-slate-700">Technology</a>
+      <a href="#reviews" onclick="toggleMobileMenu()" class="block py-1.5 text-slate-700">Patient Stories</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block py-1.5 text-slate-700">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden pt-10 pb-20 lg:pt-16 lg:pb-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-6 space-y-7">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-tealDeep/10 text-tealDeep text-xs font-semibold tracking-wide">
+            <span>★ 4.9/5 Google Rating</span>
+            <span>•</span>
+            <span data-en="100% Painless Laser & Microscopic Dentistry" data-ta="100% வலியில்லா நவீன பல் சிகிச்சை">100% Painless Laser & Microscopic Dentistry</span>
+          </div>
+
+          <h1 class="font-editorial text-5xl sm:text-6xl lg:text-[64px] font-bold text-tealDeep leading-[1.06] tracking-tight"
+              data-en="Gentle Care for a Confident, Healthy Smile."
+              data-ta="உங்கள் அழகான புன்னகைக்கான நம்பிக்கையான பல் சிகிச்சை.">
+            Gentle Care for a Confident, Healthy Smile.
+          </h1>
+
+          <p class="text-slate-600 text-lg leading-relaxed max-w-xl"
+             data-en="Experience stress-free dental care at Dhilip Dental Clinic. From single-sitting painless root canals to invisible aligners and full-mouth implants, we combine clinical precision with warm hospitality."
+             data-ta="திலீப் பல் மருத்துவமனையில் வலியில்லாத, பாதுகாப்பான நவீன பல் சிகிச்சைகளை பெறுங்கள். ஒரே நாளில் ரூட் கனால் முதல் இம்பிளான்ட் வரை அனைத்தும் ஒரே இடத்தில்.">
+            Experience stress-free dental care at Dhilip Dental Clinic. From single-sitting painless root canals to invisible aligners and full-mouth implants, we combine clinical precision with warm hospitality.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#book" class="bg-tealDeep hover:bg-tealDark text-white font-semibold px-7 py-4 rounded-full shadow-lg shadow-tealDeep/20 transition transform hover:-translate-y-0.5"
+               data-en="Book Free Consultation" data-ta="இலவச ஆலோசனைக்கு முன்பதிவு">
+              Book Free Consultation
+            </a>
+            <a href="https://wa.me/919876543210?text=Hello%20Dhilip%20Dental%20Clinic,%20I%20would%20like%20to%20book%20an%20appointment." target="_blank"
+               class="inline-flex items-center gap-2.5 bg-white hover:bg-cream text-tealDeep border border-tealDeep/20 font-semibold px-6 py-4 rounded-full transition">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+              <span data-en="WhatsApp Clinic" data-ta="வாட்ஸ்அப் தொடர்பு">WhatsApp Clinic</span>
+            </a>
+          </div>
+
+          <!-- Trust Metrics -->
+          <div class="grid grid-cols-3 gap-6 pt-6 border-t border-tealDeep/10 max-w-lg">
+            <div>
+              <p class="font-editorial text-3xl font-bold text-tealDeep">12+</p>
+              <p class="text-xs text-slate-500 font-medium mt-0.5" data-en="Years Experience" data-ta="ஆண்டுகள் அனுபவம்">Years Experience</p>
+            </div>
+            <div>
+              <p class="font-editorial text-3xl font-bold text-tealDeep">8,500+</p>
+              <p class="text-xs text-slate-500 font-medium mt-0.5" data-en="Happy Patients" data-ta="மகிழ்ச்சியான நோயாளிகள்">Happy Patients</p>
+            </div>
+            <div>
+              <p class="font-editorial text-3xl font-bold text-tealDeep">7-Step</p>
+              <p class="text-xs text-slate-500 font-medium mt-0.5" data-en="Autoclave Sterilization" data-ta="சுத்திகரிப்பு பாதுகாப்பு">Autoclave Sterilization</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Card -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative rounded-[2rem] overflow-hidden shadow-2xl border-8 border-white bg-cream aspect-[4/4.3]">
+            <img
+              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80"
+              alt="Modern Dental Clinic Chair and Suite"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-tealDark/60 via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-5 rounded-2xl shadow-lg flex items-center justify-between gap-4">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-goldSoft">Chief Dental Surgeon</p>
+                <p class="font-editorial text-2xl font-bold text-tealDeep">Dr. Dhilip Kumar, MDS</p>
+                <p class="text-xs text-slate-500">Endodontist & Implantologist • Reg. No: 18492</p>
+              </div>
+              <a href="#book" class="shrink-0 bg-tealDeep text-white text-xs font-semibold px-4 py-2.5 rounded-xl hover:bg-tealDark transition">
+                Consult →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Treatments & Transparent Pricing Section -->
+  <section id="treatments" class="py-20 bg-cream/70 border-y border-tealDeep/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-goldSoft">Specialized Care</span>
+          <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-tealDeep mt-2"
+              data-en="Treatments & Transparent Fees"
+              data-ta="சிகிச்சைகள் மற்றும் கட்டண விவரம்">
+            Treatments & Transparent Fees
+          </h2>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap gap-2" id="categoryFilters">
+          <button onclick="filterTreatments('all')" class="filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-tealDeep text-white transition cursor-pointer">All</button>
+          <button onclick="filterTreatments('Pain Relief')" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-slate-700 hover:bg-tealDeep/10 transition cursor-pointer">Pain Relief & RCT</button>
+          <button onclick="filterTreatments('Implants')" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-slate-700 hover:bg-tealDeep/10 transition cursor-pointer">Implants & Crowns</button>
+          <button onclick="filterTreatments('Cosmetic')" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-slate-700 hover:bg-tealDeep/10 transition cursor-pointer">Aligners & Smile</button>
+          <button onclick="filterTreatments('Preventive')" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-slate-700 hover:bg-tealDeep/10 transition cursor-pointer">Cleaning & Kids</button>
+        </div>
+      </div>
+
+      <!-- Treatments Grid -->
+      <div id="treatmentsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors & Clinic Philosophy -->
+  <section id="doctors" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-goldSoft">Meet The Specialists</span>
+        <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-tealDeep mt-2">Experienced Hands, Gentle Approach</h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">Every treatment plan is explained clearly with digital intraoral scans before we begin—no hidden charges, no unnecessary procedures.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Doctor 1 -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-tealDeep/10 shadow-sm flex flex-col sm:flex-row gap-6 items-center">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=80"
+               alt="Dr. Dhilip Kumar"
+               class="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl object-cover shrink-0 bg-cream" />
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-tealDeep/10 text-tealDeep text-xs font-semibold mb-2">Founder & Chief Surgeon</span>
+            <h3 class="font-editorial text-2xl font-bold text-tealDeep">Dr. Dhilip Kumar, MDS</h3>
+            <p class="text-xs font-semibold text-goldSoft mt-0.5">Conservative Dentistry, Endodontics & Implants</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">Specializes in single-sitting microscopic root canal treatments, full-mouth dental implants, and painless laser procedures with 12+ years of clinical excellence.</p>
+          </div>
+        </div>
+
+        <!-- Doctor 2 -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-tealDeep/10 shadow-sm flex flex-col sm:flex-row gap-6 items-center">
+          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=500&q=80"
+               alt="Dr. Priya Darshini"
+               class="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl object-cover shrink-0 bg-cream" />
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-sage/10 text-sage text-xs font-semibold mb-2">Orthodontics & Pediatric Care</span>
+            <h3 class="font-editorial text-2xl font-bold text-tealDeep">Dr. Priya Darshini, MDS</h3>
+            <p class="text-xs font-semibold text-goldSoft mt-0.5">Clear Aligners, Braces & Kids Dentistry</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">Certified invisible aligner specialist dedicated to smile designing, painless pediatric dental care, and anxiety-free visits for children and adults.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modern Technology & Hygiene Banner -->
+  <section id="technology" class="py-16 bg-tealDeep text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <p class="text-goldSoft font-editorial text-3xl font-bold">01</p>
+          <h3 class="font-semibold text-lg mt-2">Low-Radiation Digital X-Ray</h3>
+          <p class="text-sm text-white/75 mt-2">Instant RVG digital imaging with 90% less radiation than conventional dental X-rays.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <p class="text-goldSoft font-editorial text-3xl font-bold">02</p>
+          <h3 class="font-semibold text-lg mt-2">Class-B Autoclave Sterilization</h3>
+          <p class="text-sm text-white/75 mt-2">Every instrument goes through a 7-step ultrasonic cleaning and sealed pouch sterilization cycle.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <p class="text-goldSoft font-editorial text-3xl font-bold">03</p>
+          <h3 class="font-semibold text-lg mt-2">3D Intraoral Scanner</h3>
+          <p class="text-sm text-white/75 mt-2">No messy impression trays—see a 3D digital model of your teeth and smile preview in minutes.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+          <p class="text-goldSoft font-editorial text-3xl font-bold">04</p>
+          <h3 class="font-semibold text-lg mt-2">Painless Computerized Anesthesia</h3>
+          <p class="text-sm text-white/75 mt-2">Gentle numbing technology ensuring zero discomfort even during wisdom tooth or RCT procedures.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Booking Section -->
+  <section id="book" class="py-20 bg-cream/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-[2rem] shadow-xl border border-tealDeep/10 overflow-hidden grid lg:grid-cols-12">
+        <!-- Left Info Panel -->
+        <div class="lg:col-span-5 bg-tealDark text-white p-8 sm:p-10 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-goldSoft">Instant Scheduling</span>
+            <h2 class="font-editorial text-4xl font-bold mt-2 leading-tight">Book Your Visit in 30 Seconds</h2>
+            <p class="text-white/80 text-sm mt-4 leading-relaxed">
+              Skip the waiting room. Pick your preferred treatment, doctor, and time slot—get instant confirmation on WhatsApp.
+            </p>
+
+            <div class="mt-8 space-y-4 text-sm">
+              <div class="flex items-start gap-3">
+                <span class="text-goldSoft font-bold">✓</span>
+                <span>Zero waiting time for pre-booked slots</span>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-goldSoft font-bold">✓</span>
+                <span>Digital X-ray & complete oral checkup included</span>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-goldSoft font-bold">✓</span>
+                <span>0% EMI available on Implants & Aligners</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-10 pt-6 border-t border-white/15 text-xs text-white/75 space-y-1">
+            <p class="font-semibold text-white text-sm">Need Urgent Pain Relief?</p>
+            <p>Call our Emergency Desk: <a href="tel:+919876543210" class="text-goldSoft font-bold underline">+91 98765 43210</a></p>
+          </div>
+        </div>
+
+        <!-- Right Booking Form -->
+        <div class="lg:col-span-7 p-8 sm:p-10">
+          <form id="appointmentForm" onsubmit="handleBooking(event)" class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Patient Full Name *</label>
+                <input type="text" id="patientName" required placeholder="e.g. Karthik Subramanian"
+                       class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealDeep focus:outline-none text-sm bg-ivory/50" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+                <input type="tel" id="patientPhone" required placeholder="e.g. 98765 43210"
+                       class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealDeep focus:outline-none text-sm bg-ivory/50" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Select Treatment</label>
+                <select id="treatmentSelect" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealDeep focus:outline-none text-sm bg-ivory/50">
+                  <option value="General Dental Checkup & Consultation">General Dental Checkup & Consultation</option>
+                  <option value="Single-Sitting Painless Root Canal (RCT)">Single-Sitting Painless Root Canal (RCT)</option>
+                  <option value="Dental Implants">Dental Implants</option>
+                  <option value="Invisible Aligners / Braces">Invisible Aligners / Braces</option>
+                  <option value="Laser Teeth Whitening">Laser Teeth Whitening</option>
+                  <option value="Ultrasonic Scaling & Polishing">Ultrasonic Scaling & Polishing</option>
+                  <option value="Kids Dental Care">Kids Dental Care</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Preferred Doctor</label>
+                <select id="doctorSelect" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealDeep focus:outline-none text-sm bg-ivory/50">
+                  <option value="Dr. Dhilip Kumar, MDS">Dr. Dhilip Kumar, MDS (Chief Surgeon)</option>
+                  <option value="Dr. Priya Darshini, MDS">Dr. Priya Darshini, MDS (Orthodontist)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Preferred Date *</label>
+                <input type="date" id="visitDate" required
+                       class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealDeep focus:outline-none text-sm bg-ivory/50" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Preferred Time Slot</label>
+                <select id="timeSlot" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealDeep focus:outline-none text-sm bg-ivory/50">
+                  <option value="10:00 AM (Morning)">10:00 AM (Morning)</option>
+                  <option value="11:30 AM (Morning)">11:30 AM (Morning)</option>
+                  <option value="05:30 PM (Evening)">05:30 PM (Evening)</option>
+                  <option value="07:00 PM (Evening)">07:00 PM (Evening)</option>
+                  <option value="08:15 PM (Evening)">08:15 PM (Evening)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Symptoms or Notes (Optional)</label>
+              <textarea id="patientNotes" rows="2" placeholder="Tooth sensitivity, wisdom tooth pain, smile alignment..."
+                        class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealDeep focus:outline-none text-sm bg-ivory/50"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-tealDeep hover:bg-tealDark text-white font-semibold py-4 rounded-xl shadow-md transition cursor-pointer">
+              Confirm Appointment Slot
+            </button>
+          </form>
+
+          <!-- Booking Confirmation Card (Hidden initially) -->
+          <div id="bookingConfirmation" class="hidden text-center py-6 space-y-4">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto text-2xl font-bold">✓</div>
+            <h3 class="font-editorial text-3xl font-bold text-tealDeep">Appointment Reserved!</h3>
+            <p id="confirmationSummary" class="text-sm text-slate-600 max-w-md mx-auto"></p>
+            <div class="inline-block bg-cream px-4 py-2 rounded-lg text-xs font-mono font-bold text-tealDeep" id="bookingRef"></div>
+            <div class="pt-3 flex flex-wrap justify-center gap-3">
+              <a id="whatsappConfirmLink" href="#" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-6 py-3 rounded-full transition">
+                Send Confirmation on WhatsApp
+              </a>
+              <button onclick="resetBookingForm()" class="bg-cream hover:bg-slate-200 text-slate-700 text-sm font-semibold px-5 py-3 rounded-full transition cursor-pointer">
+                Book Another
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Patient Reviews -->
+  <section id="reviews" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-goldSoft">Verified Patient Feedback</span>
+        <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-tealDeep mt-2">Trusted by Families Across Tamil Nadu</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-7 rounded-3xl border border-tealDeep/10 shadow-sm">
+          <div class="text-goldSoft text-sm mb-3">★★★★★</div>
+          <p class="text-slate-600 text-sm leading-relaxed">"I was terrified of root canal treatment, but Dr. Dhilip completed it in a single sitting without any pain at all. Very clean clinic and polite staff."</p>
+          <div class="mt-5 pt-4 border-t border-slate-100">
+            <p class="font-semibold text-sm text-tealDeep">Senthil Nathan</p>
+            <p class="text-xs text-slate-400">Single-Sitting RCT & Zirconia Crown</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-7 rounded-3xl border border-tealDeep/10 shadow-sm">
+          <div class="text-goldSoft text-sm mb-3">★★★★★</div>
+          <p class="text-slate-600 text-sm leading-relaxed">"Got my invisible aligners done with Dr. Priya. She showed the 3D scan simulation on day one and explained the exact timeline and cost upfront."</p>
+          <div class="mt-5 pt-4 border-t border-slate-100">
+            <p class="font-semibold text-sm text-tealDeep">Divya Bharathi</p>
+            <p class="text-xs text-slate-400">Clear Aligners Treatment</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-7 rounded-3xl border border-tealDeep/10 shadow-sm">
+          <div class="text-goldSoft text-sm mb-3">★★★★★</div>
+          <p class="text-slate-600 text-sm leading-relaxed">"Brought my 7-year-old son for a cavity filling. They made him feel completely comfortable and explained brushing habits patiently. Highly recommended!"</p>
+          <div class="mt-5 pt-4 border-t border-slate-100">
+            <p class="font-semibold text-sm text-tealDeep">Meenakshi Sundaram</p>
+            <p class="text-xs text-slate-400">Pediatric Dental Care</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="bg-tealDark text-white pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div>
+          <h3 class="font-editorial text-3xl font-bold">Dhilip Dental Clinic</h3>
+          <p class="text-white/70 text-sm mt-3 leading-relaxed">
+            Advanced microscopic dentistry, dental implants, and family smile care delivered with warmth and transparency.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-semibold text-sm uppercase tracking-wider text-goldSoft mb-4">Clinic Address</h4>
+          <p class="text-sm text-white/80 leading-relaxed">
+            No. 42, Main Commercial Road,<br />
+            Near Bus Stand, Tamil Nadu — 638001
+          </p>
+          <a href="https://maps.google.com" target="_blank" class="inline-block mt-3 text-xs font-semibold text-goldSoft underline">
+            Open in Google Maps →
+          </a>
+        </div>
+
+        <div>
+          <h4 class="font-semibold text-sm uppercase tracking-wider text-goldSoft mb-4">Clinic Hours</h4>
+          <ul class="text-sm text-white/80 space-y-2">
+            <li>Mon – Sat: 9:30 AM – 1:30 PM</li>
+            <li>Evening: 5:00 PM – 9:00 PM</li>
+            <li>Sunday: 10:00 AM – 1:00 PM (By Appt)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-semibold text-sm uppercase tracking-wider text-goldSoft mb-4">Direct Contact</h4>
+          <p class="text-sm text-white/80">Phone: +91 98765 43210</p>
+          <p class="text-sm text-white/80 mt-1">Email: care@dhilipdental.in</p>
+          <a href="https://wa.me/919876543210" target="_blank"
+             class="inline-block mt-4 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold px-4 py-2.5 rounded-full transition">
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+        <p>© 2026 Dhilip Dental Clinic. All rights reserved.</p>
+        <p>Designed for Painless & Modern Dental Care</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Treatment Detail Modal -->
+  <div id="treatmentModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-7 shadow-2xl relative">
+      <button onclick="closeModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream text-slate-700 hover:bg-slate-200 flex items-center justify-center font-bold cursor-pointer">✕</button>
+      <span id="modalCategory" class="text-xs font-bold uppercase tracking-wider text-goldSoft"></span>
+      <h3 id="modalTitle" class="font-editorial text-3xl font-bold text-tealDeep mt-1"></h3>
+      <p id="modalPrice" class="text-lg font-bold text-sage mt-1"></p>
+      <p id="modalDesc" class="text-sm text-slate-600 mt-4 leading-relaxed"></p>
+      <div class="mt-5 bg-cream rounded-2xl p-4 text-xs text-slate-700 space-y-1.5">
+        <p><strong>Duration:</strong> <span id="modalDuration"></span></p>
+        <p><strong>Anesthesia:</strong> Painless Computerized Local Numbing</p>
+        <p><strong>Warranty:</strong> Digital Treatment Record & Follow-up Included</p>
+      </div>
+      <div class="mt-6 flex gap-3">
+        <button id="modalBookBtn" class="flex-1 bg-tealDeep hover:bg-tealDark text-white font-semibold py-3.5 rounded-xl transition cursor-pointer">
+          Book This Treatment
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const treatments = [
+      {
+        id: 1,
+        category: 'Pain Relief',
+        name: 'Single-Sitting Painless RCT',
+        taName: 'ஒரே நாளில் வலியில்லா ரூட் கனால்',
+        price: '₹3,500 onwards',
+        duration: '45 – 60 Mins (1 Visit)',
+        desc: 'Microscopic rotary root canal treatment that saves your natural infected tooth in a single comfortable appointment with zero post-op pain.'
+      },
+      {
+        id: 2,
+        category: 'Implants',
+        name: 'Titanium & Swiss Dental Implants',
+        taName: 'நிரந்தர பல் இம்பிளான்ட் சிகிச்சை',
+        price: '₹18,000 onwards',
+        duration: '2 Visits (Keyhole Procedure)',
+        desc: 'Permanent, natural-feeling replacement for missing teeth using biocompatible titanium implants with lifetime warranty options.'
+      },
+      {
+        id: 3,
+        category: 'Cosmetic',
+        name: 'Invisible Clear Aligners',
+        taName: 'தெரியாத கிளியர் அலைனர்ஸ்',
+        price: '₹35,000 onwards',
+        duration: '4 – 8 Months (Custom 3D)',
+        desc: 'Straighten crooked or gapped teeth discreetly without metal wires using custom 3D-printed transparent aligners.'
+      },
+      {
+        id: 4,
+        category: 'Implants',
+        name: 'Metal-Free Zirconia Crowns',
+        taName: 'சிர்கோனியா பீங்கான் பல் கேப்',
+        price: '₹5,500 onwards',
+        duration: '2 Days (3D Digital Scan)',
+        desc: 'Ultra-strong, tooth-colored ceramic crowns precision-milled to match your natural smile shade with 10-to-15 year warranty.'
+      },
+      {
+        id: 5,
+        category: 'Cosmetic',
+        name: 'Laser Teeth Whitening',
+        taName: 'லேசர் பற்கள் வெண்மையாக்குதல்',
+        price: '₹4,500',
+        duration: '40 Mins (Up to 6 Shades Brighter)',
+        desc: 'Safe, enamel-friendly in-office laser whitening to remove coffee, tea, and tobacco stains in a single session.'
+      },
+      {
+        id: 6,
+        category: 'Preventive',
+        name: 'Ultrasonic Scaling & Kids Care',
+        taName: 'பல் சுத்தம் செய்தல் & குழந்தைகள் சிகிச்சை',
+        price: '₹800 onwards',
+        duration: '30 Mins',
+        desc: 'Gentle ultrasonic tartar removal, gum health care, fluoride protection, and painless cavity fillings for children and adults.'
+      }
+    ];
+
+    let currentLang = 'en';
+
+    function renderTreatments(filter = 'all') {
+      const grid = document.getElementById('treatmentsGrid');
+      const filtered = filter === 'all' ? treatments : treatments.filter(t => t.category === filter);
+
+      grid.innerHTML = filtered.map(item => `
+        <div class="bg-white rounded-3xl p-7 border border-tealDeep/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-tealDeep/10 text-tealDeep text-[11px] font-bold uppercase tracking-wider">${item.category}</span>
+              <span class="text-xs text-slate-400 font-medium">${item.duration}</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-bold text-tealDeep">${currentLang === 'ta' ? item.taName : item.name}</h3>
+            <p class="text-sage font-bold text-base mt-1">${item.price}</p>
+            <p class="text-slate-600 text-sm mt-3 leading-relaxed">${item.desc}</p>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+            <button onclick="openTreatmentModal(${item.id})" class="text-xs font-semibold text-tealDeep hover:underline cursor-pointer">
+              View Details →
+            </button>
+            <button onclick="selectAndBook('${item.name}')" class="bg-cream hover:bg-tealDeep hover:text-white text-tealDeep text-xs font-semibold px-4 py-2 rounded-full transition cursor-pointer">
+              Book Slot
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterTreatments(category) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-tealDeep', 'text-white');
+        btn.classList.add('bg-white', 'text-slate-700');
+      });
+      event.target.classList.remove('bg-white', 'text-slate-700');
+      event.target.classList.add('bg-tealDeep', 'text-white');
+      renderTreatments(category);
+    }
+
+    function openTreatmentModal(id) {
+      const item = treatments.find(t => t.id === id);
+      if (!item) return;
+      document.getElementById('modalCategory').textContent = item.category;
+      document.getElementById('modalTitle').textContent = item.name;
+      document.getElementById('modalPrice').textContent = item.price;
+      document.getElementById('modalDesc').textContent = item.desc;
+      document.getElementById('modalDuration').textContent = item.duration;
+      document.getElementById('modalBookBtn').onclick = () => {
+        closeModal();
+        selectAndBook(item.name);
+      };
+      document.getElementById('treatmentModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('treatmentModal').classList.add('hidden');
+    }
+
+    function selectAndBook(treatmentName) {
+      const select = document.getElementById('treatmentSelect');
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value.toLowerCase().includes(treatmentName.split(' ')[0].toLowerCase())) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+      document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function handleBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('patientName').value.trim();
+      const phone = document.getElementById('patientPhone').value.trim();
+      const treatment = document.getElementById('treatmentSelect').value;
+      const doctor = document.getElementById('doctorSelect').value;
+      const date = document.getElementById('visitDate').value;
+      const slot = document.getElementById('timeSlot').value;
+      const refId = 'DDC-' + Math.floor(1000 + Math.random() * 9000);
+
+      document.getElementById('confirmationSummary').textContent =
+        `Thank you, ${name}. Your consultation for ${treatment} with ${doctor} is scheduled on ${date} at ${slot}.`;
+      document.getElementById('bookingRef').textContent = `Booking ID: ${refId}`;
+
+      const waMsg = encodeURIComponent(
+        `Hello Dhilip Dental Clinic,\nBooking ID: ${refId}\nName: ${name}\nPhone: ${phone}\nTreatment: ${treatment}\nDoctor: ${doctor}\nDate & Time: ${date} (${slot})`
+      );
+      document.getElementById('whatsappConfirmLink').href = `https://wa.me/919876543210?text=${waMsg}`;
+
+      document.getElementById('appointmentForm').classList.add('hidden');
+      document.getElementById('bookingConfirmation').classList.remove('hidden');
+    }
+
+    function resetBookingForm() {
+      document.getElementById('appointmentForm').reset();
+      document.getElementById('bookingConfirmation').classList.add('hidden');
+      document.getElementById('appointmentForm').classList.remove('hidden');
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'ta' : 'en';
+      document.querySelectorAll('[data-en]').forEach(el => {
+        el.textContent = el.getAttribute(`data-${currentLang}`);
+      });
+      renderTreatments('all');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    // Set default date to today
+    document.getElementById('visitDate').valueAsDate = new Date();
+    renderTreatments('all');
+  </script>
+</body>
+</html>
